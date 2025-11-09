@@ -1,10 +1,10 @@
-import React,{ useState } from 'react'
+import React, { useState } from 'react'
 
 const MenuBar = () => {
-    const [isOpen, setisopen] = useState(false);
+    const [isOpen, setisOpen] = useState(false);
 
   const handleToggle = () => {
-    setisopen(prev => !prev);
+    setisOpen(prev => !prev);
 }
 
   return (

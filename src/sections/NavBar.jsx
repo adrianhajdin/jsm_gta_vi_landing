@@ -1,4 +1,3 @@
-import { useState } from "react"
 import MenuBar from "./MenuBar";
 
 const NavBar = () => {
