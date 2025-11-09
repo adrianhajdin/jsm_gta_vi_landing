@@ -64,7 +64,7 @@ main {
     @apply w-dvw overflow-x-hidden;
   }
   nav {
-    @apply fixed top-0 left-0 w-full flex justify-between items-center md:p-16 p-5 z-[100];
+    @apply fixed top-0 left-0 w-full flex justify-between items-center md:p-14 p-5 z-[100];
   }
   .gradient-title {
     @apply md:text-[8rem] text-[5rem] font-round-bold !font-extrabold uppercase md:leading-[7rem] leading-[4.5rem] text-center bg-gradient-to-r from-pink-400 via-red-400 to-orange-400 bg-clip-text text-transparent;
@@ -252,3 +252,58 @@ main {
 .lucia-life-content {
   background: radial-gradient(ellipse, #111117 20%, transparent 70%);
 }
+
+
+/* ===== Sidebar Code is Here  ===== */
+
+.menu-bar{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  overflow: hidden;
+  position: relative;
+  z-index: 500;
+}
+.menu-bar:hover{
+  cursor: pointer;
+  transition: all 400ms ease-in-out;
+  background-color: rgb(194, 193, 193);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.first-bar, .second-bar{
+  width: 25px;
+  height: 5px;
+  background-color: white;
+}
+
+
+.first-bar.open{
+  transform: translateY(6px) rotate(45deg);
+  height: 5px;
+  transition: all 300ms ease-in-out;
+}
+
+.second-bar.open{
+  transform: translateY(-3px) rotate(-45deg);
+  height: 5px;
+  transition: all 300ms ease-in-out;
+}
+
+.first-bar.closed{
+  transform: rotate(0);
+  transition: all 300ms ease-in-out;
+}
+
+.second-bar.closed{
+  transform: rotate(0);
+  transition: all 300ms ease-in-out;
+}
+
